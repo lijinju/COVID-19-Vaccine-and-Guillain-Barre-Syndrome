@@ -166,5 +166,4 @@ SELECT
     has_GBS AS hasgbs,
     COUNT(DISTINCT person_id) AS unique_patient_count
 FROM queue_group
-GROUP BY group_id, has_GBS
 ORDER BY group_id, has_GBS;
