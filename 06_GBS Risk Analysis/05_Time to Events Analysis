@@ -1,7 +1,7 @@
 # ============================================================================
 # survival_analysis.R
 # Description: Kaplan-Meier survival analysis and Cox regression for GBS risk
-# Compares time-to-GBS across exposure groups from your pipeline
+# Compares time-to-GBS across exposure groups
 # ============================================================================
 
 # Load required libraries
