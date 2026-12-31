@@ -1,3 +1,4 @@
+
 This repository contains the data processing pipeline and analytic code for a large-scale retrospective cohort study evaluating the incidence of Guillain-Barré Syndrome (GBS) following COVID-19 vaccination.
 
 The pipeline is built on the OMOP Common Data Model (CDM) and incorporates epidemiological safeguards to address immortal time bias, competing risks, and surveillance bias.
